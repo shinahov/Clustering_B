@@ -1,0 +1,67 @@
+{
+  "name": "GMM",
+  "description": "",
+  "machines": [
+    {
+      "name": "GMM",
+      "description": "",
+      "location": "GMM.mch",
+      "lastUsedPreferenceName": "default",
+      "validationTasks": [
+        {
+          "taskType": "CBC_FIND_REDUNDANT_INVARIANTS",
+          "id": "1",
+          "selected": false
+        },
+        {
+          "taskType": "LTL",
+          "description": "",
+          "stateLimit": -1,
+          "code": "{mode = E_STEP}\n\n\n",
+          "startState": "CURRENT_STATE",
+          "expectedResult": true,
+          "selected": true
+        },
+        {
+          "taskType": "LTL",
+          "description": "",
+          "stateLimit": -1,
+          "code": "G({mode = M_STEP} => F {mode = E_STEP})\n",
+          "startState": "ALL_INITIAL_STATES",
+          "expectedResult": true,
+          "selected": true
+        }
+      ],
+      "ltlPatterns": [],
+      "simulations": [
+        {
+          "path": "GMM.py"
+        }
+      ],
+      "visBVisualisations": []
+    }
+  ],
+  "requirements": [
+    {
+      "name": "mode1",
+      "introducedAt": "GMM",
+      "text": "G(mode = E_STEP → F(mode = M_STEP))\n",
+      "validationObligations": [
+        {
+          "machine": "GMM",
+          "expression": "M_STEP or E_STEP"
+        }
+      ]
+    }
+  ],
+  "preferences": [],
+  "metadata": {
+    "fileType": "Project",
+    "formatVersion": 57,
+    "savedAt": "2025-08-06T15:42:50.236503600Z",
+    "creator": "User",
+    "proB2KernelVersion": "4.13.2-SNAPSHOT",
+    "proBCliVersion": null,
+    "modelName": null
+  }
+}

@@ -1,0 +1,219 @@
+DEFINITIONS
+
+
+    CLUSTER_d == 
+        %x,y.(x : 
+                VECTOR_SPACE & y : VECTOR_SPACE 
+              | VECTOR_ABS(VECTOR_DIFF(x,y)));
+
+    N_POINTS == real(card(dom(POINTS)));
+    K_CLUST == real(card(dom(CLUSTERS)));
+
+    cluster_mean(c) ==
+     ( SIGMA(i).(i : CLUSTERS(c) | prj1(POINTS(i))) / real(card(CLUSTERS(c))),
+       SIGMA(i).(i : CLUSTERS(c) | prj2(POINTS(i))) / real(card(CLUSTERS(c))) );
+
+    CENTROID_MAP == %c.( c: dom(CLUSTERS) | cluster_mean(c));
+
+       GLOBAL_MEAN ==
+     ( SIGMA(i).(i:dom(POINTS) | prj1(POINTS(i))) / N_POINTS,
+       SIGMA(i).(i:dom(POINTS) | prj2(POINTS(i))) / N_POINTS );
+
+    
+    WITHIN_SCATTER ==
+      SIGMA(i).(
+        i : dom(POINTS) |
+          (VECTOR_DISTANCE(POINTS(i), CENTROID_MAP(CLUSTER_VON_PUNKT(i))) ** 2)
+      );
+
+    W_mean_intra ==
+  (IF N_POINTS = 0.0 THEN 0.0 ELSE EK_SUMDIST / N_POINTS END);
+
+    CENTROID_DIST(i,j) ==
+  VECTOR_DISTANCE(CENTROID_MAP(i), CENTROID_MAP(j));
+
+   EK_SUMDIST ==
+  SIGMA(p).(
+    p : dom(POINTS) |
+      VECTOR_DISTANCE(POINTS(p), CENTROID_MAP(CLUSTER_VON_PUNKT(p)))
+  );
+
+   SUM_INTER_CENTROID_DIST ==
+  SIGMA(i).( i : dom(CLUSTERS) |
+    SIGMA(j).( j : dom(CLUSTERS) & j > i | CENTROID_DIST(i,j) )
+  );
+
+  NUM_CENTROID_PAIRS ==
+  (IF K_CLUST < 2.0
+   THEN 0.0
+   ELSE real(card(dom(CLUSTERS)) * (card(dom(CLUSTERS)) - 1)) / 2.0
+   END);
+
+ 
+
+    CLUSTER_SCATTER(c) ==
+  (IF card(CLUSTERS(c)) = 0
+   THEN 0.0
+   ELSE
+     ( SIGMA(ii).(
+         ii : CLUSTERS(c) |
+           VECTOR_DISTANCE(POINTS(ii), CENTROID_MAP(c))
+       )
+     ) / CLUSTER_SIZE(c)
+   END);
+
+   RSET_DB(i) ==
+  { (j).( j : dom(CLUSTERS) & j /= i & CENTROID_DIST(i,j) > 0.0 ) |
+      (CLUSTER_SCATTER(i) + CLUSTER_SCATTER(j)) / CENTROID_DIST(i,j)
+  };
+
+  RMAX_DB(i) ==
+  (IF card(RSET_DB(i)) = 0
+   THEN 0.0
+   ELSE max(RSET_DB(i))
+   END);
+
+    /* Between scatter */
+    CLUSTER_SIZE(c) ==
+      real(card(CLUSTERS(c)));
+
+   CLUSTER_DIAM(c) ==
+  (IF card(CLUSTERS(c)) < 2
+   THEN 0.0
+   ELSE
+     max({
+       (i,j).( i : CLUSTERS(c) & j : CLUSTERS(c) & i /= j ) |
+         VECTOR_DISTANCE(POINTS(i), POINTS(j))
+     })
+   END);
+
+    BETWEEN_SCATTER ==
+      SIGMA(c).(
+        c : dom(CLUSTERS) |
+          CLUSTER_SIZE(c) *
+          (VECTOR_DISTANCE(CENTROID_MAP(c), GLOBAL_MEAN) ** 2)
+      );
+
+    MAX_INTRA_CLUSTER_DIAM ==
+  (IF card(dom(CLUSTERS)) = 0
+   THEN 0.0
+   ELSE
+     max({
+       (c).( c : dom(CLUSTERS)) |
+         CLUSTER_DIAM(c)
+     })
+   END);
+
+  INTER_CLUSTER_DIST(c1, c2) ==
+  (IF c1 = c2 THEN 99.0 ELSIF card(CLUSTERS(c1)) = 0 THEN 99.0 ELSIF card(CLUSTERS(c2)) = 0 
+   THEN 99.0 
+   ELSE
+     min({
+       (i,j).( i : CLUSTERS(c1) & j : CLUSTERS(c2) ) |
+         VECTOR_DISTANCE(POINTS(i), POINTS(j))
+     })
+   END);
+
+MIN_INTER_CLUSTER_DIST ==
+  (IF card(dom(CLUSTERS)) < 2
+   THEN 0.0
+   ELSE
+     min({
+       (c1,c2).( c1 : dom(CLUSTERS) & c2 : dom(CLUSTERS) & c1 /= c2 ) |
+         INTER_CLUSTER_DIST(c1, c2)
+     })
+   END);
+
+    
+avg_dist_to_cluster(i, cc) ==
+  (IF CLUSTER_SIZE(cc) = 0.0
+   THEN 0.0
+   ELSE
+     ( SIGMA(jj).(
+         jj : CLUSTERS(cc) |
+           VECTOR_DISTANCE(POINTS(i), POINTS(jj))
+       )
+     ) / CLUSTER_SIZE(cc)
+   END);
+
+
+G_mean_inter ==
+  (IF NUM_CENTROID_PAIRS = 0.0
+   THEN 0.0
+   ELSE SUM_INTER_CENTROID_DIST / NUM_CENTROID_PAIRS
+   END);
+
+
+intra_avg_dist(i) ==
+  (IF real(card(CLUSTERS(CLUSTER_VON_PUNKT(i)) \ { i })) = 0.0
+   THEN 0.0
+   ELSE
+     ( SIGMA(jj).(
+         jj : CLUSTERS(CLUSTER_VON_PUNKT(i)) & jj /= i |
+           VECTOR_DISTANCE(POINTS(i), POINTS(jj))
+       )
+     ) / real(card(CLUSTERS(CLUSTER_VON_PUNKT(i)) \ { i }))
+   END);
+
+
+dist_inter_cluster(i) ==
+  (IF card(dom(CLUSTERS) \ { CLUSTER_VON_PUNKT(i) }) = 0
+   THEN 0.0
+   ELSE
+     min({
+       (cc).( cc : dom(CLUSTERS) & cc /= CLUSTER_VON_PUNKT(i) ) |
+         avg_dist_to_cluster(i, cc)
+     })
+   END);
+
+
+sil_point(i) ==
+  (IF RMAX(intra_avg_dist(i), dist_inter_cluster(i)) = 0.0
+   THEN 0.0
+   ELSE
+     (dist_inter_cluster(i) - intra_avg_dist(i))
+     / RMAX(intra_avg_dist(i), dist_inter_cluster(i))
+   END);
+
+
+silhouette_index ==
+  (IF N_POINTS = 0.0
+   THEN 0.0
+   ELSE
+     ( SIGMA(ii).( ii : dom(POINTS) | sil_point(ii) ) ) / N_POINTS
+   END);
+
+
+    
+    CH ==
+      (IF K_CLUST > 1.0 & N_POINTS > K_CLUST
+       THEN ( (BETWEEN_SCATTER / (K_CLUST - 1.0)) /
+              (WITHIN_SCATTER  / (N_POINTS - K_CLUST)) )
+       ELSE 0.0
+       END);
+
+    DUNN_INDEX ==
+  (IF MAX_INTRA_CLUSTER_DIAM = 0.0
+   THEN 0.0
+   ELSE MIN_INTER_CLUSTER_DIST / MAX_INTRA_CLUSTER_DIAM
+   END);
+
+    DB_index ==
+  (IF K_CLUST > 1.0
+   THEN ( SIGMA(i).( i : dom(CLUSTERS) | RMAX_DB(i) ) ) / K_CLUST
+   ELSE 0.0
+   END);
+
+  
+   WG_index ==
+  (IF W_mean_intra = 0.0
+   THEN 0.0
+   ELSE G_mean_inter / W_mean_intra
+   END);
+
+
+   WB_index ==
+  (IF BETWEEN_SCATTER = 0.0
+   THEN 0.0
+   ELSE WITHIN_SCATTER / BETWEEN_SCATTER
+   END);

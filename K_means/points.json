@@ -1,0 +1,5525 @@
+{
+  "svg": "punkt.svg",
+  "items": [
+    {
+      "id": "cluster1",
+      "attr": "x",
+      "value": "prj1(CENTROID_MAP(1))"
+    },
+    {
+      "id": "cluster1",
+      "attr": "y",
+      "value": "prj2(CENTROID_MAP(1))"
+    },
+    {
+      "id": "cluster2",
+      "attr": "x",
+      "value": "prj1(CENTROID_MAP(2))"
+    },
+    {
+      "id": "cluster2",
+      "attr": "y",
+      "value": "prj2(CENTROID_MAP(2))"
+    },
+    {
+      "id": "cluster3",
+      "attr": "x",
+      "value": "prj1(CENTROID_MAP(3))"
+    },
+    {
+      "id": "cluster3",
+      "attr": "y",
+      "value": "prj2(CENTROID_MAP(3))"
+    },
+    {
+      "id": "cluster4",
+      "attr": "x",
+      "value": "prj1(CENTROID_MAP(4))"
+    },
+    {
+      "id": "cluster4",
+      "attr": "y",
+      "value": "prj2(CENTROID_MAP(4))"
+    },
+    {
+      "id": "cluster5",
+      "attr": "x",
+      "value": "prj1(CENTROID_MAP(5))"
+    },
+    {
+      "id": "cluster5",
+      "attr": "y",
+      "value": "prj2(CENTROID_MAP(5))"
+    },
+    {
+      "id": "cluster6",
+      "attr": "x",
+      "value": "prj1(CENTROID_MAP(6))"
+    },
+    {
+      "id": "cluster6",
+      "attr": "y",
+      "value": "prj2(CENTROID_MAP(6))"
+    },
+    {
+      "id": "punkt1",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(1))"
+    },
+    {
+      "id": "punkt1",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(1))"
+    },
+    {
+      "id": "punkt1",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(1))"
+    },
+    {
+      "id": "punkt2",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(2))"
+    },
+    {
+      "id": "punkt2",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(2))"
+    },
+    {
+      "id": "punkt2",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(2))"
+    },
+    {
+      "id": "punkt3",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(3))"
+    },
+    {
+      "id": "punkt3",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(3))"
+    },
+    {
+      "id": "punkt3",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(3))"
+    },
+    {
+      "id": "punkt4",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(4))"
+    },
+    {
+      "id": "punkt4",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(4))"
+    },
+    {
+      "id": "punkt4",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(4))"
+    },
+    {
+      "id": "punkt5",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(5))"
+    },
+    {
+      "id": "punkt5",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(5))"
+    },
+    {
+      "id": "punkt5",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(5))"
+    },
+    {
+      "id": "punkt6",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(6))"
+    },
+    {
+      "id": "punkt6",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(6))"
+    },
+    {
+      "id": "punkt6",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(6))"
+    },
+    {
+      "id": "punkt7",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(7))"
+    },
+    {
+      "id": "punkt7",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(7))"
+    },
+    {
+      "id": "punkt7",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(7))"
+    },
+    {
+      "id": "punkt8",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(8))"
+    },
+    {
+      "id": "punkt8",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(8))"
+    },
+    {
+      "id": "punkt8",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(8))"
+    },
+    {
+      "id": "punkt9",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(9))"
+    },
+    {
+      "id": "punkt9",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(9))"
+    },
+    {
+      "id": "punkt9",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(9))"
+    },
+    {
+      "id": "punkt10",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(10))"
+    },
+    {
+      "id": "punkt10",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(10))"
+    },
+    {
+      "id": "punkt10",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(10))"
+    },
+    {
+      "id": "punkt11",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(11))"
+    },
+    {
+      "id": "punkt11",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(11))"
+    },
+    {
+      "id": "punkt11",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(11))"
+    },
+    {
+      "id": "punkt12",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(12))"
+    },
+    {
+      "id": "punkt12",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(12))"
+    },
+    {
+      "id": "punkt12",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(12))"
+    },
+    {
+      "id": "punkt13",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(13))"
+    },
+    {
+      "id": "punkt13",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(13))"
+    },
+    {
+      "id": "punkt13",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(13))"
+    },
+    {
+      "id": "punkt14",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(14))"
+    },
+    {
+      "id": "punkt14",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(14))"
+    },
+    {
+      "id": "punkt14",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(14))"
+    },
+    {
+      "id": "punkt15",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(15))"
+    },
+    {
+      "id": "punkt15",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(15))"
+    },
+    {
+      "id": "punkt15",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(15))"
+    },
+    {
+      "id": "punkt16",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(16))"
+    },
+    {
+      "id": "punkt16",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(16))"
+    },
+    {
+      "id": "punkt16",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(16))"
+    },
+    {
+      "id": "punkt17",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(17))"
+    },
+    {
+      "id": "punkt17",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(17))"
+    },
+    {
+      "id": "punkt17",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(17))"
+    },
+    {
+      "id": "punkt18",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(18))"
+    },
+    {
+      "id": "punkt18",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(18))"
+    },
+    {
+      "id": "punkt18",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(18))"
+    },
+    {
+      "id": "punkt19",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(19))"
+    },
+    {
+      "id": "punkt19",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(19))"
+    },
+    {
+      "id": "punkt19",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(19))"
+    },
+    {
+      "id": "punkt20",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(20))"
+    },
+    {
+      "id": "punkt20",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(20))"
+    },
+    {
+      "id": "punkt20",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(20))"
+    },
+    {
+      "id": "punkt21",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(21))"
+    },
+    {
+      "id": "punkt21",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(21))"
+    },
+    {
+      "id": "punkt21",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(21))"
+    },
+    {
+      "id": "punkt22",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(22))"
+    },
+    {
+      "id": "punkt22",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(22))"
+    },
+    {
+      "id": "punkt22",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(22))"
+    },
+    {
+      "id": "punkt23",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(23))"
+    },
+    {
+      "id": "punkt23",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(23))"
+    },
+    {
+      "id": "punkt23",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(23))"
+    },
+    {
+      "id": "punkt24",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(24))"
+    },
+    {
+      "id": "punkt24",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(24))"
+    },
+    {
+      "id": "punkt24",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(24))"
+    },
+    {
+      "id": "punkt25",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(25))"
+    },
+    {
+      "id": "punkt25",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(25))"
+    },
+    {
+      "id": "punkt25",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(25))"
+    },
+    {
+      "id": "punkt26",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(26))"
+    },
+    {
+      "id": "punkt26",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(26))"
+    },
+    {
+      "id": "punkt26",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(26))"
+    },
+    {
+      "id": "punkt27",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(27))"
+    },
+    {
+      "id": "punkt27",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(27))"
+    },
+    {
+      "id": "punkt27",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(27))"
+    },
+    {
+      "id": "punkt28",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(28))"
+    },
+    {
+      "id": "punkt28",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(28))"
+    },
+    {
+      "id": "punkt28",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(28))"
+    },
+    {
+      "id": "punkt29",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(29))"
+    },
+    {
+      "id": "punkt29",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(29))"
+    },
+    {
+      "id": "punkt29",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(29))"
+    },
+    {
+      "id": "punkt30",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(30))"
+    },
+    {
+      "id": "punkt30",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(30))"
+    },
+    {
+      "id": "punkt30",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(30))"
+    },
+    {
+      "id": "punkt31",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(31))"
+    },
+    {
+      "id": "punkt31",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(31))"
+    },
+    {
+      "id": "punkt31",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(31))"
+    },
+    {
+      "id": "punkt32",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(32))"
+    },
+    {
+      "id": "punkt32",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(32))"
+    },
+    {
+      "id": "punkt32",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(32))"
+    },
+    {
+      "id": "punkt33",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(33))"
+    },
+    {
+      "id": "punkt33",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(33))"
+    },
+    {
+      "id": "punkt33",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(33))"
+    },
+    {
+      "id": "punkt34",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(34))"
+    },
+    {
+      "id": "punkt34",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(34))"
+    },
+    {
+      "id": "punkt34",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(34))"
+    },
+    {
+      "id": "punkt35",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(35))"
+    },
+    {
+      "id": "punkt35",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(35))"
+    },
+    {
+      "id": "punkt35",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(35))"
+    },
+    {
+      "id": "punkt36",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(36))"
+    },
+    {
+      "id": "punkt36",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(36))"
+    },
+    {
+      "id": "punkt36",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(36))"
+    },
+    {
+      "id": "punkt37",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(37))"
+    },
+    {
+      "id": "punkt37",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(37))"
+    },
+    {
+      "id": "punkt37",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(37))"
+    },
+    {
+      "id": "punkt38",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(38))"
+    },
+    {
+      "id": "punkt38",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(38))"
+    },
+    {
+      "id": "punkt38",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(38))"
+    },
+    {
+      "id": "punkt39",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(39))"
+    },
+    {
+      "id": "punkt39",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(39))"
+    },
+    {
+      "id": "punkt39",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(39))"
+    },
+    {
+      "id": "punkt40",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(40))"
+    },
+    {
+      "id": "punkt40",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(40))"
+    },
+    {
+      "id": "punkt40",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(40))"
+    },
+    {
+      "id": "punkt41",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(41))"
+    },
+    {
+      "id": "punkt41",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(41))"
+    },
+    {
+      "id": "punkt41",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(41))"
+    },
+    {
+      "id": "punkt42",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(42))"
+    },
+    {
+      "id": "punkt42",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(42))"
+    },
+    {
+      "id": "punkt42",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(42))"
+    },
+    {
+      "id": "punkt43",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(43))"
+    },
+    {
+      "id": "punkt43",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(43))"
+    },
+    {
+      "id": "punkt43",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(43))"
+    },
+    {
+      "id": "punkt44",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(44))"
+    },
+    {
+      "id": "punkt44",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(44))"
+    },
+    {
+      "id": "punkt44",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(44))"
+    },
+    {
+      "id": "punkt45",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(45))"
+    },
+    {
+      "id": "punkt45",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(45))"
+    },
+    {
+      "id": "punkt45",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(45))"
+    },
+    {
+      "id": "punkt46",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(46))"
+    },
+    {
+      "id": "punkt46",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(46))"
+    },
+    {
+      "id": "punkt46",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(46))"
+    },
+    {
+      "id": "punkt47",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(47))"
+    },
+    {
+      "id": "punkt47",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(47))"
+    },
+    {
+      "id": "punkt47",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(47))"
+    },
+    {
+      "id": "punkt48",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(48))"
+    },
+    {
+      "id": "punkt48",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(48))"
+    },
+    {
+      "id": "punkt48",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(48))"
+    },
+    {
+      "id": "punkt49",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(49))"
+    },
+    {
+      "id": "punkt49",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(49))"
+    },
+    {
+      "id": "punkt49",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(49))"
+    },
+    {
+      "id": "punkt50",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(50))"
+    },
+    {
+      "id": "punkt50",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(50))"
+    },
+    {
+      "id": "punkt50",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(50))"
+    },
+    {
+      "id": "punkt51",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(51))"
+    },
+    {
+      "id": "punkt51",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(51))"
+    },
+    {
+      "id": "punkt51",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(51))"
+    },
+    {
+      "id": "punkt52",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(52))"
+    },
+    {
+      "id": "punkt52",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(52))"
+    },
+    {
+      "id": "punkt52",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(52))"
+    },
+    {
+      "id": "punkt53",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(53))"
+    },
+    {
+      "id": "punkt53",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(53))"
+    },
+    {
+      "id": "punkt53",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(53))"
+    },
+    {
+      "id": "punkt54",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(54))"
+    },
+    {
+      "id": "punkt54",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(54))"
+    },
+    {
+      "id": "punkt54",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(54))"
+    },
+    {
+      "id": "punkt55",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(55))"
+    },
+    {
+      "id": "punkt55",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(55))"
+    },
+    {
+      "id": "punkt55",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(55))"
+    },
+    {
+      "id": "punkt56",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(56))"
+    },
+    {
+      "id": "punkt56",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(56))"
+    },
+    {
+      "id": "punkt56",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(56))"
+    },
+    {
+      "id": "punkt57",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(57))"
+    },
+    {
+      "id": "punkt57",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(57))"
+    },
+    {
+      "id": "punkt57",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(57))"
+    },
+    {
+      "id": "punkt58",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(58))"
+    },
+    {
+      "id": "punkt58",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(58))"
+    },
+    {
+      "id": "punkt58",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(58))"
+    },
+    {
+      "id": "punkt59",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(59))"
+    },
+    {
+      "id": "punkt59",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(59))"
+    },
+    {
+      "id": "punkt59",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(59))"
+    },
+    {
+      "id": "punkt60",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(60))"
+    },
+    {
+      "id": "punkt60",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(60))"
+    },
+    {
+      "id": "punkt60",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(60))"
+    },
+    {
+      "id": "punkt61",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(61))"
+    },
+    {
+      "id": "punkt61",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(61))"
+    },
+    {
+      "id": "punkt61",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(61))"
+    },
+    {
+      "id": "punkt62",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(62))"
+    },
+    {
+      "id": "punkt62",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(62))"
+    },
+    {
+      "id": "punkt62",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(62))"
+    },
+    {
+      "id": "punkt63",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(63))"
+    },
+    {
+      "id": "punkt63",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(63))"
+    },
+    {
+      "id": "punkt63",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(63))"
+    },
+    {
+      "id": "punkt64",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(64))"
+    },
+    {
+      "id": "punkt64",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(64))"
+    },
+    {
+      "id": "punkt64",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(64))"
+    },
+    {
+      "id": "punkt65",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(65))"
+    },
+    {
+      "id": "punkt65",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(65))"
+    },
+    {
+      "id": "punkt65",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(65))"
+    },
+    {
+      "id": "punkt66",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(66))"
+    },
+    {
+      "id": "punkt66",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(66))"
+    },
+    {
+      "id": "punkt66",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(66))"
+    },
+    {
+      "id": "punkt67",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(67))"
+    },
+    {
+      "id": "punkt67",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(67))"
+    },
+    {
+      "id": "punkt67",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(67))"
+    },
+    {
+      "id": "punkt68",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(68))"
+    },
+    {
+      "id": "punkt68",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(68))"
+    },
+    {
+      "id": "punkt68",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(68))"
+    },
+    {
+      "id": "punkt69",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(69))"
+    },
+    {
+      "id": "punkt69",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(69))"
+    },
+    {
+      "id": "punkt69",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(69))"
+    },
+    {
+      "id": "punkt70",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(70))"
+    },
+    {
+      "id": "punkt70",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(70))"
+    },
+    {
+      "id": "punkt70",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(70))"
+    },
+    {
+      "id": "punkt71",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(71))"
+    },
+    {
+      "id": "punkt71",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(71))"
+    },
+    {
+      "id": "punkt71",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(71))"
+    },
+    {
+      "id": "punkt72",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(72))"
+    },
+    {
+      "id": "punkt72",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(72))"
+    },
+    {
+      "id": "punkt72",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(72))"
+    },
+    {
+      "id": "punkt73",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(73))"
+    },
+    {
+      "id": "punkt73",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(73))"
+    },
+    {
+      "id": "punkt73",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(73))"
+    },
+    {
+      "id": "punkt74",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(74))"
+    },
+    {
+      "id": "punkt74",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(74))"
+    },
+    {
+      "id": "punkt74",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(74))"
+    },
+    {
+      "id": "punkt75",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(75))"
+    },
+    {
+      "id": "punkt75",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(75))"
+    },
+    {
+      "id": "punkt75",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(75))"
+    },
+    {
+      "id": "punkt76",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(76))"
+    },
+    {
+      "id": "punkt76",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(76))"
+    },
+    {
+      "id": "punkt76",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(76))"
+    },
+    {
+      "id": "punkt77",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(77))"
+    },
+    {
+      "id": "punkt77",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(77))"
+    },
+    {
+      "id": "punkt77",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(77))"
+    },
+    {
+      "id": "punkt78",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(78))"
+    },
+    {
+      "id": "punkt78",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(78))"
+    },
+    {
+      "id": "punkt78",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(78))"
+    },
+    {
+      "id": "punkt79",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(79))"
+    },
+    {
+      "id": "punkt79",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(79))"
+    },
+    {
+      "id": "punkt79",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(79))"
+    },
+    {
+      "id": "punkt80",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(80))"
+    },
+    {
+      "id": "punkt80",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(80))"
+    },
+    {
+      "id": "punkt80",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(80))"
+    },
+    {
+      "id": "punkt81",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(81))"
+    },
+    {
+      "id": "punkt81",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(81))"
+    },
+    {
+      "id": "punkt81",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(81))"
+    },
+    {
+      "id": "punkt82",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(82))"
+    },
+    {
+      "id": "punkt82",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(82))"
+    },
+    {
+      "id": "punkt82",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(82))"
+    },
+    {
+      "id": "punkt83",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(83))"
+    },
+    {
+      "id": "punkt83",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(83))"
+    },
+    {
+      "id": "punkt83",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(83))"
+    },
+    {
+      "id": "punkt84",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(84))"
+    },
+    {
+      "id": "punkt84",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(84))"
+    },
+    {
+      "id": "punkt84",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(84))"
+    },
+    {
+      "id": "punkt85",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(85))"
+    },
+    {
+      "id": "punkt85",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(85))"
+    },
+    {
+      "id": "punkt85",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(85))"
+    },
+    {
+      "id": "punkt86",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(86))"
+    },
+    {
+      "id": "punkt86",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(86))"
+    },
+    {
+      "id": "punkt86",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(86))"
+    },
+    {
+      "id": "punkt87",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(87))"
+    },
+    {
+      "id": "punkt87",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(87))"
+    },
+    {
+      "id": "punkt87",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(87))"
+    },
+    {
+      "id": "punkt88",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(88))"
+    },
+    {
+      "id": "punkt88",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(88))"
+    },
+    {
+      "id": "punkt88",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(88))"
+    },
+    {
+      "id": "punkt89",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(89))"
+    },
+    {
+      "id": "punkt89",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(89))"
+    },
+    {
+      "id": "punkt89",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(89))"
+    },
+    {
+      "id": "punkt90",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(90))"
+    },
+    {
+      "id": "punkt90",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(90))"
+    },
+    {
+      "id": "punkt90",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(90))"
+    },
+    {
+      "id": "punkt91",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(91))"
+    },
+    {
+      "id": "punkt91",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(91))"
+    },
+    {
+      "id": "punkt91",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(91))"
+    },
+    {
+      "id": "punkt92",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(92))"
+    },
+    {
+      "id": "punkt92",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(92))"
+    },
+    {
+      "id": "punkt92",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(92))"
+    },
+    {
+      "id": "punkt93",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(93))"
+    },
+    {
+      "id": "punkt93",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(93))"
+    },
+    {
+      "id": "punkt93",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(93))"
+    },
+    {
+      "id": "punkt94",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(94))"
+    },
+    {
+      "id": "punkt94",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(94))"
+    },
+    {
+      "id": "punkt94",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(94))"
+    },
+    {
+      "id": "punkt95",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(95))"
+    },
+    {
+      "id": "punkt95",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(95))"
+    },
+    {
+      "id": "punkt95",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(95))"
+    },
+    {
+      "id": "punkt96",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(96))"
+    },
+    {
+      "id": "punkt96",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(96))"
+    },
+    {
+      "id": "punkt96",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(96))"
+    },
+    {
+      "id": "punkt97",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(97))"
+    },
+    {
+      "id": "punkt97",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(97))"
+    },
+    {
+      "id": "punkt97",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(97))"
+    },
+    {
+      "id": "punkt98",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(98))"
+    },
+    {
+      "id": "punkt98",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(98))"
+    },
+    {
+      "id": "punkt98",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(98))"
+    },
+    {
+      "id": "punkt99",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(99))"
+    },
+    {
+      "id": "punkt99",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(99))"
+    },
+    {
+      "id": "punkt99",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(99))"
+    },
+    {
+      "id": "punkt100",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(100))"
+    },
+    {
+      "id": "punkt100",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(100))"
+    },
+    {
+      "id": "punkt100",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(100))"
+    },
+    {
+      "id": "punkt101",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(101))"
+    },
+    {
+      "id": "punkt101",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(101))"
+    },
+    {
+      "id": "punkt101",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(101))"
+    },
+    {
+      "id": "punkt102",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(102))"
+    },
+    {
+      "id": "punkt102",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(102))"
+    },
+    {
+      "id": "punkt102",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(102))"
+    },
+    {
+      "id": "punkt103",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(103))"
+    },
+    {
+      "id": "punkt103",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(103))"
+    },
+    {
+      "id": "punkt103",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(103))"
+    },
+    {
+      "id": "punkt104",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(104))"
+    },
+    {
+      "id": "punkt104",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(104))"
+    },
+    {
+      "id": "punkt104",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(104))"
+    },
+    {
+      "id": "punkt105",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(105))"
+    },
+    {
+      "id": "punkt105",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(105))"
+    },
+    {
+      "id": "punkt105",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(105))"
+    },
+    {
+      "id": "punkt106",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(106))"
+    },
+    {
+      "id": "punkt106",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(106))"
+    },
+    {
+      "id": "punkt106",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(106))"
+    },
+    {
+      "id": "punkt107",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(107))"
+    },
+    {
+      "id": "punkt107",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(107))"
+    },
+    {
+      "id": "punkt107",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(107))"
+    },
+    {
+      "id": "punkt108",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(108))"
+    },
+    {
+      "id": "punkt108",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(108))"
+    },
+    {
+      "id": "punkt108",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(108))"
+    },
+    {
+      "id": "punkt109",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(109))"
+    },
+    {
+      "id": "punkt109",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(109))"
+    },
+    {
+      "id": "punkt109",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(109))"
+    },
+    {
+      "id": "punkt110",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(110))"
+    },
+    {
+      "id": "punkt110",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(110))"
+    },
+    {
+      "id": "punkt110",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(110))"
+    },
+    {
+      "id": "punkt111",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(111))"
+    },
+    {
+      "id": "punkt111",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(111))"
+    },
+    {
+      "id": "punkt111",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(111))"
+    },
+    {
+      "id": "punkt112",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(112))"
+    },
+    {
+      "id": "punkt112",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(112))"
+    },
+    {
+      "id": "punkt112",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(112))"
+    },
+    {
+      "id": "punkt113",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(113))"
+    },
+    {
+      "id": "punkt113",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(113))"
+    },
+    {
+      "id": "punkt113",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(113))"
+    },
+    {
+      "id": "punkt114",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(114))"
+    },
+    {
+      "id": "punkt114",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(114))"
+    },
+    {
+      "id": "punkt114",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(114))"
+    },
+    {
+      "id": "punkt115",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(115))"
+    },
+    {
+      "id": "punkt115",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(115))"
+    },
+    {
+      "id": "punkt115",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(115))"
+    },
+    {
+      "id": "punkt116",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(116))"
+    },
+    {
+      "id": "punkt116",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(116))"
+    },
+    {
+      "id": "punkt116",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(116))"
+    },
+    {
+      "id": "punkt117",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(117))"
+    },
+    {
+      "id": "punkt117",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(117))"
+    },
+    {
+      "id": "punkt117",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(117))"
+    },
+    {
+      "id": "punkt118",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(118))"
+    },
+    {
+      "id": "punkt118",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(118))"
+    },
+    {
+      "id": "punkt118",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(118))"
+    },
+    {
+      "id": "punkt119",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(119))"
+    },
+    {
+      "id": "punkt119",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(119))"
+    },
+    {
+      "id": "punkt119",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(119))"
+    },
+    {
+      "id": "punkt120",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(120))"
+    },
+    {
+      "id": "punkt120",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(120))"
+    },
+    {
+      "id": "punkt120",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(120))"
+    },
+    {
+      "id": "punkt121",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(121))"
+    },
+    {
+      "id": "punkt121",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(121))"
+    },
+    {
+      "id": "punkt121",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(121))"
+    },
+    {
+      "id": "punkt122",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(122))"
+    },
+    {
+      "id": "punkt122",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(122))"
+    },
+    {
+      "id": "punkt122",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(122))"
+    },
+    {
+      "id": "punkt123",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(123))"
+    },
+    {
+      "id": "punkt123",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(123))"
+    },
+    {
+      "id": "punkt123",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(123))"
+    },
+    {
+      "id": "punkt124",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(124))"
+    },
+    {
+      "id": "punkt124",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(124))"
+    },
+    {
+      "id": "punkt124",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(124))"
+    },
+    {
+      "id": "punkt125",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(125))"
+    },
+    {
+      "id": "punkt125",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(125))"
+    },
+    {
+      "id": "punkt125",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(125))"
+    },
+    {
+      "id": "punkt126",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(126))"
+    },
+    {
+      "id": "punkt126",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(126))"
+    },
+    {
+      "id": "punkt126",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(126))"
+    },
+    {
+      "id": "punkt127",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(127))"
+    },
+    {
+      "id": "punkt127",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(127))"
+    },
+    {
+      "id": "punkt127",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(127))"
+    },
+    {
+      "id": "punkt128",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(128))"
+    },
+    {
+      "id": "punkt128",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(128))"
+    },
+    {
+      "id": "punkt128",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(128))"
+    },
+    {
+      "id": "punkt129",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(129))"
+    },
+    {
+      "id": "punkt129",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(129))"
+    },
+    {
+      "id": "punkt129",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(129))"
+    },
+    {
+      "id": "punkt130",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(130))"
+    },
+    {
+      "id": "punkt130",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(130))"
+    },
+    {
+      "id": "punkt130",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(130))"
+    },
+    {
+      "id": "punkt131",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(131))"
+    },
+    {
+      "id": "punkt131",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(131))"
+    },
+    {
+      "id": "punkt131",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(131))"
+    },
+    {
+      "id": "punkt132",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(132))"
+    },
+    {
+      "id": "punkt132",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(132))"
+    },
+    {
+      "id": "punkt132",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(132))"
+    },
+    {
+      "id": "punkt133",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(133))"
+    },
+    {
+      "id": "punkt133",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(133))"
+    },
+    {
+      "id": "punkt133",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(133))"
+    },
+    {
+      "id": "punkt134",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(134))"
+    },
+    {
+      "id": "punkt134",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(134))"
+    },
+    {
+      "id": "punkt134",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(134))"
+    },
+    {
+      "id": "punkt135",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(135))"
+    },
+    {
+      "id": "punkt135",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(135))"
+    },
+    {
+      "id": "punkt135",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(135))"
+    },
+    {
+      "id": "punkt136",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(136))"
+    },
+    {
+      "id": "punkt136",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(136))"
+    },
+    {
+      "id": "punkt136",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(136))"
+    },
+    {
+      "id": "punkt137",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(137))"
+    },
+    {
+      "id": "punkt137",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(137))"
+    },
+    {
+      "id": "punkt137",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(137))"
+    },
+    {
+      "id": "punkt138",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(138))"
+    },
+    {
+      "id": "punkt138",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(138))"
+    },
+    {
+      "id": "punkt138",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(138))"
+    },
+    {
+      "id": "punkt139",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(139))"
+    },
+    {
+      "id": "punkt139",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(139))"
+    },
+    {
+      "id": "punkt139",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(139))"
+    },
+    {
+      "id": "punkt140",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(140))"
+    },
+    {
+      "id": "punkt140",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(140))"
+    },
+    {
+      "id": "punkt140",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(140))"
+    },
+    {
+      "id": "punkt141",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(141))"
+    },
+    {
+      "id": "punkt141",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(141))"
+    },
+    {
+      "id": "punkt141",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(141))"
+    },
+    {
+      "id": "punkt142",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(142))"
+    },
+    {
+      "id": "punkt142",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(142))"
+    },
+    {
+      "id": "punkt142",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(142))"
+    },
+    {
+      "id": "punkt143",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(143))"
+    },
+    {
+      "id": "punkt143",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(143))"
+    },
+    {
+      "id": "punkt143",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(143))"
+    },
+    {
+      "id": "punkt144",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(144))"
+    },
+    {
+      "id": "punkt144",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(144))"
+    },
+    {
+      "id": "punkt144",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(144))"
+    },
+    {
+      "id": "punkt145",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(145))"
+    },
+    {
+      "id": "punkt145",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(145))"
+    },
+    {
+      "id": "punkt145",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(145))"
+    },
+    {
+      "id": "punkt146",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(146))"
+    },
+    {
+      "id": "punkt146",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(146))"
+    },
+    {
+      "id": "punkt146",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(146))"
+    },
+    {
+      "id": "punkt147",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(147))"
+    },
+    {
+      "id": "punkt147",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(147))"
+    },
+    {
+      "id": "punkt147",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(147))"
+    },
+    {
+      "id": "punkt148",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(148))"
+    },
+    {
+      "id": "punkt148",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(148))"
+    },
+    {
+      "id": "punkt148",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(148))"
+    },
+    {
+      "id": "punkt149",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(149))"
+    },
+    {
+      "id": "punkt149",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(149))"
+    },
+    {
+      "id": "punkt149",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(149))"
+    },
+    {
+      "id": "punkt150",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(150))"
+    },
+    {
+      "id": "punkt150",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(150))"
+    },
+    {
+      "id": "punkt150",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(150))"
+    },
+    {
+      "id": "punkt151",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(151))"
+    },
+    {
+      "id": "punkt151",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(151))"
+    },
+    {
+      "id": "punkt151",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(151))"
+    },
+    {
+      "id": "punkt152",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(152))"
+    },
+    {
+      "id": "punkt152",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(152))"
+    },
+    {
+      "id": "punkt152",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(152))"
+    },
+    {
+      "id": "punkt153",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(153))"
+    },
+    {
+      "id": "punkt153",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(153))"
+    },
+    {
+      "id": "punkt153",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(153))"
+    },
+    {
+      "id": "punkt154",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(154))"
+    },
+    {
+      "id": "punkt154",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(154))"
+    },
+    {
+      "id": "punkt154",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(154))"
+    },
+    {
+      "id": "punkt155",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(155))"
+    },
+    {
+      "id": "punkt155",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(155))"
+    },
+    {
+      "id": "punkt155",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(155))"
+    },
+    {
+      "id": "punkt156",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(156))"
+    },
+    {
+      "id": "punkt156",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(156))"
+    },
+    {
+      "id": "punkt156",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(156))"
+    },
+    {
+      "id": "punkt157",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(157))"
+    },
+    {
+      "id": "punkt157",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(157))"
+    },
+    {
+      "id": "punkt157",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(157))"
+    },
+    {
+      "id": "punkt158",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(158))"
+    },
+    {
+      "id": "punkt158",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(158))"
+    },
+    {
+      "id": "punkt158",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(158))"
+    },
+    {
+      "id": "punkt159",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(159))"
+    },
+    {
+      "id": "punkt159",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(159))"
+    },
+    {
+      "id": "punkt159",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(159))"
+    },
+    {
+      "id": "punkt160",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(160))"
+    },
+    {
+      "id": "punkt160",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(160))"
+    },
+    {
+      "id": "punkt160",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(160))"
+    },
+    {
+      "id": "punkt161",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(161))"
+    },
+    {
+      "id": "punkt161",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(161))"
+    },
+    {
+      "id": "punkt161",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(161))"
+    },
+    {
+      "id": "punkt162",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(162))"
+    },
+    {
+      "id": "punkt162",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(162))"
+    },
+    {
+      "id": "punkt162",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(162))"
+    },
+    {
+      "id": "punkt163",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(163))"
+    },
+    {
+      "id": "punkt163",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(163))"
+    },
+    {
+      "id": "punkt163",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(163))"
+    },
+    {
+      "id": "punkt164",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(164))"
+    },
+    {
+      "id": "punkt164",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(164))"
+    },
+    {
+      "id": "punkt164",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(164))"
+    },
+    {
+      "id": "punkt165",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(165))"
+    },
+    {
+      "id": "punkt165",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(165))"
+    },
+    {
+      "id": "punkt165",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(165))"
+    },
+    {
+      "id": "punkt166",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(166))"
+    },
+    {
+      "id": "punkt166",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(166))"
+    },
+    {
+      "id": "punkt166",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(166))"
+    },
+    {
+      "id": "punkt167",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(167))"
+    },
+    {
+      "id": "punkt167",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(167))"
+    },
+    {
+      "id": "punkt167",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(167))"
+    },
+    {
+      "id": "punkt168",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(168))"
+    },
+    {
+      "id": "punkt168",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(168))"
+    },
+    {
+      "id": "punkt168",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(168))"
+    },
+    {
+      "id": "punkt169",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(169))"
+    },
+    {
+      "id": "punkt169",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(169))"
+    },
+    {
+      "id": "punkt169",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(169))"
+    },
+    {
+      "id": "punkt170",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(170))"
+    },
+    {
+      "id": "punkt170",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(170))"
+    },
+    {
+      "id": "punkt170",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(170))"
+    },
+    {
+      "id": "punkt171",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(171))"
+    },
+    {
+      "id": "punkt171",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(171))"
+    },
+    {
+      "id": "punkt171",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(171))"
+    },
+    {
+      "id": "punkt172",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(172))"
+    },
+    {
+      "id": "punkt172",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(172))"
+    },
+    {
+      "id": "punkt172",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(172))"
+    },
+    {
+      "id": "punkt173",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(173))"
+    },
+    {
+      "id": "punkt173",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(173))"
+    },
+    {
+      "id": "punkt173",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(173))"
+    },
+    {
+      "id": "punkt174",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(174))"
+    },
+    {
+      "id": "punkt174",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(174))"
+    },
+    {
+      "id": "punkt174",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(174))"
+    },
+    {
+      "id": "punkt175",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(175))"
+    },
+    {
+      "id": "punkt175",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(175))"
+    },
+    {
+      "id": "punkt175",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(175))"
+    },
+    {
+      "id": "punkt176",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(176))"
+    },
+    {
+      "id": "punkt176",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(176))"
+    },
+    {
+      "id": "punkt176",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(176))"
+    },
+    {
+      "id": "punkt177",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(177))"
+    },
+    {
+      "id": "punkt177",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(177))"
+    },
+    {
+      "id": "punkt177",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(177))"
+    },
+    {
+      "id": "punkt178",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(178))"
+    },
+    {
+      "id": "punkt178",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(178))"
+    },
+    {
+      "id": "punkt178",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(178))"
+    },
+    {
+      "id": "punkt179",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(179))"
+    },
+    {
+      "id": "punkt179",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(179))"
+    },
+    {
+      "id": "punkt179",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(179))"
+    },
+    {
+      "id": "punkt180",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(180))"
+    },
+    {
+      "id": "punkt180",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(180))"
+    },
+    {
+      "id": "punkt180",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(180))"
+    },
+    {
+      "id": "punkt181",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(181))"
+    },
+    {
+      "id": "punkt181",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(181))"
+    },
+    {
+      "id": "punkt181",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(181))"
+    },
+    {
+      "id": "punkt182",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(182))"
+    },
+    {
+      "id": "punkt182",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(182))"
+    },
+    {
+      "id": "punkt182",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(182))"
+    },
+    {
+      "id": "punkt183",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(183))"
+    },
+    {
+      "id": "punkt183",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(183))"
+    },
+    {
+      "id": "punkt183",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(183))"
+    },
+    {
+      "id": "punkt184",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(184))"
+    },
+    {
+      "id": "punkt184",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(184))"
+    },
+    {
+      "id": "punkt184",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(184))"
+    },
+    {
+      "id": "punkt185",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(185))"
+    },
+    {
+      "id": "punkt185",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(185))"
+    },
+    {
+      "id": "punkt185",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(185))"
+    },
+    {
+      "id": "punkt186",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(186))"
+    },
+    {
+      "id": "punkt186",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(186))"
+    },
+    {
+      "id": "punkt186",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(186))"
+    },
+    {
+      "id": "punkt187",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(187))"
+    },
+    {
+      "id": "punkt187",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(187))"
+    },
+    {
+      "id": "punkt187",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(187))"
+    },
+    {
+      "id": "punkt188",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(188))"
+    },
+    {
+      "id": "punkt188",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(188))"
+    },
+    {
+      "id": "punkt188",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(188))"
+    },
+    {
+      "id": "punkt189",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(189))"
+    },
+    {
+      "id": "punkt189",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(189))"
+    },
+    {
+      "id": "punkt189",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(189))"
+    },
+    {
+      "id": "punkt190",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(190))"
+    },
+    {
+      "id": "punkt190",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(190))"
+    },
+    {
+      "id": "punkt190",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(190))"
+    },
+    {
+      "id": "punkt191",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(191))"
+    },
+    {
+      "id": "punkt191",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(191))"
+    },
+    {
+      "id": "punkt191",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(191))"
+    },
+    {
+      "id": "punkt192",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(192))"
+    },
+    {
+      "id": "punkt192",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(192))"
+    },
+    {
+      "id": "punkt192",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(192))"
+    },
+    {
+      "id": "punkt193",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(193))"
+    },
+    {
+      "id": "punkt193",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(193))"
+    },
+    {
+      "id": "punkt193",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(193))"
+    },
+    {
+      "id": "punkt194",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(194))"
+    },
+    {
+      "id": "punkt194",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(194))"
+    },
+    {
+      "id": "punkt194",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(194))"
+    },
+    {
+      "id": "punkt195",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(195))"
+    },
+    {
+      "id": "punkt195",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(195))"
+    },
+    {
+      "id": "punkt195",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(195))"
+    },
+    {
+      "id": "punkt196",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(196))"
+    },
+    {
+      "id": "punkt196",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(196))"
+    },
+    {
+      "id": "punkt196",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(196))"
+    },
+    {
+      "id": "punkt197",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(197))"
+    },
+    {
+      "id": "punkt197",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(197))"
+    },
+    {
+      "id": "punkt197",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(197))"
+    },
+    {
+      "id": "punkt198",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(198))"
+    },
+    {
+      "id": "punkt198",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(198))"
+    },
+    {
+      "id": "punkt198",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(198))"
+    },
+    {
+      "id": "punkt199",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(199))"
+    },
+    {
+      "id": "punkt199",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(199))"
+    },
+    {
+      "id": "punkt199",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(199))"
+    },
+    {
+      "id": "punkt200",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(200))"
+    },
+    {
+      "id": "punkt200",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(200))"
+    },
+    {
+      "id": "punkt200",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(200))"
+    },
+    {
+      "id": "punkt201",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(201))"
+    },
+    {
+      "id": "punkt201",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(201))"
+    },
+    {
+      "id": "punkt201",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(201))"
+    },
+    {
+      "id": "punkt202",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(202))"
+    },
+    {
+      "id": "punkt202",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(202))"
+    },
+    {
+      "id": "punkt202",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(202))"
+    },
+    {
+      "id": "punkt203",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(203))"
+    },
+    {
+      "id": "punkt203",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(203))"
+    },
+    {
+      "id": "punkt203",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(203))"
+    },
+    {
+      "id": "punkt204",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(204))"
+    },
+    {
+      "id": "punkt204",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(204))"
+    },
+    {
+      "id": "punkt204",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(204))"
+    },
+    {
+      "id": "punkt205",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(205))"
+    },
+    {
+      "id": "punkt205",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(205))"
+    },
+    {
+      "id": "punkt205",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(205))"
+    },
+    {
+      "id": "punkt206",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(206))"
+    },
+    {
+      "id": "punkt206",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(206))"
+    },
+    {
+      "id": "punkt206",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(206))"
+    },
+    {
+      "id": "punkt207",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(207))"
+    },
+    {
+      "id": "punkt207",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(207))"
+    },
+    {
+      "id": "punkt207",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(207))"
+    },
+    {
+      "id": "punkt208",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(208))"
+    },
+    {
+      "id": "punkt208",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(208))"
+    },
+    {
+      "id": "punkt208",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(208))"
+    },
+    {
+      "id": "punkt209",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(209))"
+    },
+    {
+      "id": "punkt209",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(209))"
+    },
+    {
+      "id": "punkt209",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(209))"
+    },
+    {
+      "id": "punkt210",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(210))"
+    },
+    {
+      "id": "punkt210",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(210))"
+    },
+    {
+      "id": "punkt210",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(210))"
+    },
+    {
+      "id": "punkt211",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(211))"
+    },
+    {
+      "id": "punkt211",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(211))"
+    },
+    {
+      "id": "punkt211",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(211))"
+    },
+    {
+      "id": "punkt212",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(212))"
+    },
+    {
+      "id": "punkt212",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(212))"
+    },
+    {
+      "id": "punkt212",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(212))"
+    },
+    {
+      "id": "punkt213",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(213))"
+    },
+    {
+      "id": "punkt213",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(213))"
+    },
+    {
+      "id": "punkt213",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(213))"
+    },
+    {
+      "id": "punkt214",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(214))"
+    },
+    {
+      "id": "punkt214",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(214))"
+    },
+    {
+      "id": "punkt214",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(214))"
+    },
+    {
+      "id": "punkt215",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(215))"
+    },
+    {
+      "id": "punkt215",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(215))"
+    },
+    {
+      "id": "punkt215",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(215))"
+    },
+    {
+      "id": "punkt216",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(216))"
+    },
+    {
+      "id": "punkt216",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(216))"
+    },
+    {
+      "id": "punkt216",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(216))"
+    },
+    {
+      "id": "punkt217",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(217))"
+    },
+    {
+      "id": "punkt217",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(217))"
+    },
+    {
+      "id": "punkt217",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(217))"
+    },
+    {
+      "id": "punkt218",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(218))"
+    },
+    {
+      "id": "punkt218",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(218))"
+    },
+    {
+      "id": "punkt218",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(218))"
+    },
+    {
+      "id": "punkt219",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(219))"
+    },
+    {
+      "id": "punkt219",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(219))"
+    },
+    {
+      "id": "punkt219",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(219))"
+    },
+    {
+      "id": "punkt220",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(220))"
+    },
+    {
+      "id": "punkt220",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(220))"
+    },
+    {
+      "id": "punkt220",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(220))"
+    },
+    {
+      "id": "punkt221",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(221))"
+    },
+    {
+      "id": "punkt221",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(221))"
+    },
+    {
+      "id": "punkt221",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(221))"
+    },
+    {
+      "id": "punkt222",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(222))"
+    },
+    {
+      "id": "punkt222",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(222))"
+    },
+    {
+      "id": "punkt222",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(222))"
+    },
+    {
+      "id": "punkt223",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(223))"
+    },
+    {
+      "id": "punkt223",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(223))"
+    },
+    {
+      "id": "punkt223",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(223))"
+    },
+    {
+      "id": "punkt224",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(224))"
+    },
+    {
+      "id": "punkt224",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(224))"
+    },
+    {
+      "id": "punkt224",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(224))"
+    },
+    {
+      "id": "punkt225",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(225))"
+    },
+    {
+      "id": "punkt225",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(225))"
+    },
+    {
+      "id": "punkt225",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(225))"
+    },
+    {
+      "id": "punkt226",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(226))"
+    },
+    {
+      "id": "punkt226",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(226))"
+    },
+    {
+      "id": "punkt226",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(226))"
+    },
+    {
+      "id": "punkt227",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(227))"
+    },
+    {
+      "id": "punkt227",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(227))"
+    },
+    {
+      "id": "punkt227",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(227))"
+    },
+    {
+      "id": "punkt228",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(228))"
+    },
+    {
+      "id": "punkt228",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(228))"
+    },
+    {
+      "id": "punkt228",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(228))"
+    },
+    {
+      "id": "punkt229",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(229))"
+    },
+    {
+      "id": "punkt229",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(229))"
+    },
+    {
+      "id": "punkt229",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(229))"
+    },
+    {
+      "id": "punkt230",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(230))"
+    },
+    {
+      "id": "punkt230",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(230))"
+    },
+    {
+      "id": "punkt230",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(230))"
+    },
+    {
+      "id": "punkt231",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(231))"
+    },
+    {
+      "id": "punkt231",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(231))"
+    },
+    {
+      "id": "punkt231",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(231))"
+    },
+    {
+      "id": "punkt232",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(232))"
+    },
+    {
+      "id": "punkt232",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(232))"
+    },
+    {
+      "id": "punkt232",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(232))"
+    },
+    {
+      "id": "punkt233",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(233))"
+    },
+    {
+      "id": "punkt233",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(233))"
+    },
+    {
+      "id": "punkt233",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(233))"
+    },
+    {
+      "id": "punkt234",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(234))"
+    },
+    {
+      "id": "punkt234",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(234))"
+    },
+    {
+      "id": "punkt234",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(234))"
+    },
+    {
+      "id": "punkt235",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(235))"
+    },
+    {
+      "id": "punkt235",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(235))"
+    },
+    {
+      "id": "punkt235",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(235))"
+    },
+    {
+      "id": "punkt236",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(236))"
+    },
+    {
+      "id": "punkt236",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(236))"
+    },
+    {
+      "id": "punkt236",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(236))"
+    },
+    {
+      "id": "punkt237",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(237))"
+    },
+    {
+      "id": "punkt237",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(237))"
+    },
+    {
+      "id": "punkt237",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(237))"
+    },
+    {
+      "id": "punkt238",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(238))"
+    },
+    {
+      "id": "punkt238",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(238))"
+    },
+    {
+      "id": "punkt238",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(238))"
+    },
+    {
+      "id": "punkt239",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(239))"
+    },
+    {
+      "id": "punkt239",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(239))"
+    },
+    {
+      "id": "punkt239",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(239))"
+    },
+    {
+      "id": "punkt240",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(240))"
+    },
+    {
+      "id": "punkt240",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(240))"
+    },
+    {
+      "id": "punkt240",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(240))"
+    },
+    {
+      "id": "punkt241",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(241))"
+    },
+    {
+      "id": "punkt241",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(241))"
+    },
+    {
+      "id": "punkt241",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(241))"
+    },
+    {
+      "id": "punkt242",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(242))"
+    },
+    {
+      "id": "punkt242",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(242))"
+    },
+    {
+      "id": "punkt242",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(242))"
+    },
+    {
+      "id": "punkt243",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(243))"
+    },
+    {
+      "id": "punkt243",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(243))"
+    },
+    {
+      "id": "punkt243",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(243))"
+    },
+    {
+      "id": "punkt244",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(244))"
+    },
+    {
+      "id": "punkt244",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(244))"
+    },
+    {
+      "id": "punkt244",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(244))"
+    },
+    {
+      "id": "punkt245",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(245))"
+    },
+    {
+      "id": "punkt245",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(245))"
+    },
+    {
+      "id": "punkt245",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(245))"
+    },
+    {
+      "id": "punkt246",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(246))"
+    },
+    {
+      "id": "punkt246",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(246))"
+    },
+    {
+      "id": "punkt246",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(246))"
+    },
+    {
+      "id": "punkt247",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(247))"
+    },
+    {
+      "id": "punkt247",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(247))"
+    },
+    {
+      "id": "punkt247",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(247))"
+    },
+    {
+      "id": "punkt248",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(248))"
+    },
+    {
+      "id": "punkt248",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(248))"
+    },
+    {
+      "id": "punkt248",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(248))"
+    },
+    {
+      "id": "punkt249",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(249))"
+    },
+    {
+      "id": "punkt249",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(249))"
+    },
+    {
+      "id": "punkt249",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(249))"
+    },
+    {
+      "id": "punkt250",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(250))"
+    },
+    {
+      "id": "punkt250",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(250))"
+    },
+    {
+      "id": "punkt250",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(250))"
+    },
+    {
+      "id": "punkt251",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(251))"
+    },
+    {
+      "id": "punkt251",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(251))"
+    },
+    {
+      "id": "punkt251",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(251))"
+    },
+    {
+      "id": "punkt252",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(252))"
+    },
+    {
+      "id": "punkt252",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(252))"
+    },
+    {
+      "id": "punkt252",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(252))"
+    },
+    {
+      "id": "punkt253",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(253))"
+    },
+    {
+      "id": "punkt253",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(253))"
+    },
+    {
+      "id": "punkt253",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(253))"
+    },
+    {
+      "id": "punkt254",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(254))"
+    },
+    {
+      "id": "punkt254",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(254))"
+    },
+    {
+      "id": "punkt254",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(254))"
+    },
+    {
+      "id": "punkt255",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(255))"
+    },
+    {
+      "id": "punkt255",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(255))"
+    },
+    {
+      "id": "punkt255",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(255))"
+    },
+    {
+      "id": "punkt256",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(256))"
+    },
+    {
+      "id": "punkt256",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(256))"
+    },
+    {
+      "id": "punkt256",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(256))"
+    },
+    {
+      "id": "punkt257",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(257))"
+    },
+    {
+      "id": "punkt257",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(257))"
+    },
+    {
+      "id": "punkt257",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(257))"
+    },
+    {
+      "id": "punkt258",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(258))"
+    },
+    {
+      "id": "punkt258",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(258))"
+    },
+    {
+      "id": "punkt258",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(258))"
+    },
+    {
+      "id": "punkt259",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(259))"
+    },
+    {
+      "id": "punkt259",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(259))"
+    },
+    {
+      "id": "punkt259",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(259))"
+    },
+    {
+      "id": "punkt260",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(260))"
+    },
+    {
+      "id": "punkt260",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(260))"
+    },
+    {
+      "id": "punkt260",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(260))"
+    },
+    {
+      "id": "punkt261",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(261))"
+    },
+    {
+      "id": "punkt261",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(261))"
+    },
+    {
+      "id": "punkt261",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(261))"
+    },
+    {
+      "id": "punkt262",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(262))"
+    },
+    {
+      "id": "punkt262",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(262))"
+    },
+    {
+      "id": "punkt262",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(262))"
+    },
+    {
+      "id": "punkt263",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(263))"
+    },
+    {
+      "id": "punkt263",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(263))"
+    },
+    {
+      "id": "punkt263",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(263))"
+    },
+    {
+      "id": "punkt264",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(264))"
+    },
+    {
+      "id": "punkt264",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(264))"
+    },
+    {
+      "id": "punkt264",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(264))"
+    },
+    {
+      "id": "punkt265",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(265))"
+    },
+    {
+      "id": "punkt265",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(265))"
+    },
+    {
+      "id": "punkt265",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(265))"
+    },
+    {
+      "id": "punkt266",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(266))"
+    },
+    {
+      "id": "punkt266",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(266))"
+    },
+    {
+      "id": "punkt266",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(266))"
+    },
+    {
+      "id": "punkt267",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(267))"
+    },
+    {
+      "id": "punkt267",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(267))"
+    },
+    {
+      "id": "punkt267",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(267))"
+    },
+    {
+      "id": "punkt268",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(268))"
+    },
+    {
+      "id": "punkt268",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(268))"
+    },
+    {
+      "id": "punkt268",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(268))"
+    },
+    {
+      "id": "punkt269",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(269))"
+    },
+    {
+      "id": "punkt269",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(269))"
+    },
+    {
+      "id": "punkt269",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(269))"
+    },
+    {
+      "id": "punkt270",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(270))"
+    },
+    {
+      "id": "punkt270",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(270))"
+    },
+    {
+      "id": "punkt270",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(270))"
+    },
+    {
+      "id": "punkt271",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(271))"
+    },
+    {
+      "id": "punkt271",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(271))"
+    },
+    {
+      "id": "punkt271",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(271))"
+    },
+    {
+      "id": "punkt272",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(272))"
+    },
+    {
+      "id": "punkt272",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(272))"
+    },
+    {
+      "id": "punkt272",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(272))"
+    },
+    {
+      "id": "punkt273",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(273))"
+    },
+    {
+      "id": "punkt273",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(273))"
+    },
+    {
+      "id": "punkt273",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(273))"
+    },
+    {
+      "id": "punkt274",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(274))"
+    },
+    {
+      "id": "punkt274",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(274))"
+    },
+    {
+      "id": "punkt274",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(274))"
+    },
+    {
+      "id": "punkt275",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(275))"
+    },
+    {
+      "id": "punkt275",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(275))"
+    },
+    {
+      "id": "punkt275",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(275))"
+    },
+    {
+      "id": "punkt276",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(276))"
+    },
+    {
+      "id": "punkt276",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(276))"
+    },
+    {
+      "id": "punkt276",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(276))"
+    },
+    {
+      "id": "punkt277",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(277))"
+    },
+    {
+      "id": "punkt277",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(277))"
+    },
+    {
+      "id": "punkt277",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(277))"
+    },
+    {
+      "id": "punkt278",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(278))"
+    },
+    {
+      "id": "punkt278",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(278))"
+    },
+    {
+      "id": "punkt278",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(278))"
+    },
+    {
+      "id": "punkt279",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(279))"
+    },
+    {
+      "id": "punkt279",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(279))"
+    },
+    {
+      "id": "punkt279",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(279))"
+    },
+    {
+      "id": "punkt280",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(280))"
+    },
+    {
+      "id": "punkt280",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(280))"
+    },
+    {
+      "id": "punkt280",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(280))"
+    },
+    {
+      "id": "punkt281",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(281))"
+    },
+    {
+      "id": "punkt281",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(281))"
+    },
+    {
+      "id": "punkt281",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(281))"
+    },
+    {
+      "id": "punkt282",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(282))"
+    },
+    {
+      "id": "punkt282",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(282))"
+    },
+    {
+      "id": "punkt282",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(282))"
+    },
+    {
+      "id": "punkt283",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(283))"
+    },
+    {
+      "id": "punkt283",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(283))"
+    },
+    {
+      "id": "punkt283",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(283))"
+    },
+    {
+      "id": "punkt284",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(284))"
+    },
+    {
+      "id": "punkt284",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(284))"
+    },
+    {
+      "id": "punkt284",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(284))"
+    },
+    {
+      "id": "punkt285",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(285))"
+    },
+    {
+      "id": "punkt285",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(285))"
+    },
+    {
+      "id": "punkt285",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(285))"
+    },
+    {
+      "id": "punkt286",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(286))"
+    },
+    {
+      "id": "punkt286",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(286))"
+    },
+    {
+      "id": "punkt286",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(286))"
+    },
+    {
+      "id": "punkt287",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(287))"
+    },
+    {
+      "id": "punkt287",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(287))"
+    },
+    {
+      "id": "punkt287",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(287))"
+    },
+    {
+      "id": "punkt288",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(288))"
+    },
+    {
+      "id": "punkt288",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(288))"
+    },
+    {
+      "id": "punkt288",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(288))"
+    },
+    {
+      "id": "punkt289",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(289))"
+    },
+    {
+      "id": "punkt289",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(289))"
+    },
+    {
+      "id": "punkt289",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(289))"
+    },
+    {
+      "id": "punkt290",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(290))"
+    },
+    {
+      "id": "punkt290",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(290))"
+    },
+    {
+      "id": "punkt290",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(290))"
+    },
+    {
+      "id": "punkt291",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(291))"
+    },
+    {
+      "id": "punkt291",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(291))"
+    },
+    {
+      "id": "punkt291",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(291))"
+    },
+    {
+      "id": "punkt292",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(292))"
+    },
+    {
+      "id": "punkt292",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(292))"
+    },
+    {
+      "id": "punkt292",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(292))"
+    },
+    {
+      "id": "punkt293",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(293))"
+    },
+    {
+      "id": "punkt293",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(293))"
+    },
+    {
+      "id": "punkt293",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(293))"
+    },
+    {
+      "id": "punkt294",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(294))"
+    },
+    {
+      "id": "punkt294",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(294))"
+    },
+    {
+      "id": "punkt294",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(294))"
+    },
+    {
+      "id": "punkt295",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(295))"
+    },
+    {
+      "id": "punkt295",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(295))"
+    },
+    {
+      "id": "punkt295",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(295))"
+    },
+    {
+      "id": "punkt296",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(296))"
+    },
+    {
+      "id": "punkt296",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(296))"
+    },
+    {
+      "id": "punkt296",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(296))"
+    },
+    {
+      "id": "punkt297",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(297))"
+    },
+    {
+      "id": "punkt297",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(297))"
+    },
+    {
+      "id": "punkt297",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(297))"
+    },
+    {
+      "id": "punkt298",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(298))"
+    },
+    {
+      "id": "punkt298",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(298))"
+    },
+    {
+      "id": "punkt298",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(298))"
+    },
+    {
+      "id": "punkt299",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(299))"
+    },
+    {
+      "id": "punkt299",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(299))"
+    },
+    {
+      "id": "punkt299",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(299))"
+    },
+    {
+      "id": "punkt300",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(300))"
+    },
+    {
+      "id": "punkt300",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(300))"
+    },
+    {
+      "id": "punkt300",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(300))"
+    },
+    {
+      "id": "punkt301",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(301))"
+    },
+    {
+      "id": "punkt301",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(301))"
+    },
+    {
+      "id": "punkt301",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(301))"
+    },
+    {
+      "id": "punkt302",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(302))"
+    },
+    {
+      "id": "punkt302",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(302))"
+    },
+    {
+      "id": "punkt302",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(302))"
+    },
+    {
+      "id": "punkt303",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(303))"
+    },
+    {
+      "id": "punkt303",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(303))"
+    },
+    {
+      "id": "punkt303",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(303))"
+    },
+    {
+      "id": "punkt304",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(304))"
+    },
+    {
+      "id": "punkt304",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(304))"
+    },
+    {
+      "id": "punkt304",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(304))"
+    },
+    {
+      "id": "punkt305",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(305))"
+    },
+    {
+      "id": "punkt305",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(305))"
+    },
+    {
+      "id": "punkt305",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(305))"
+    },
+    {
+      "id": "punkt306",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(306))"
+    },
+    {
+      "id": "punkt306",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(306))"
+    },
+    {
+      "id": "punkt306",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(306))"
+    },
+    {
+      "id": "punkt307",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(307))"
+    },
+    {
+      "id": "punkt307",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(307))"
+    },
+    {
+      "id": "punkt307",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(307))"
+    },
+    {
+      "id": "punkt308",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(308))"
+    },
+    {
+      "id": "punkt308",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(308))"
+    },
+    {
+      "id": "punkt308",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(308))"
+    },
+    {
+      "id": "punkt309",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(309))"
+    },
+    {
+      "id": "punkt309",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(309))"
+    },
+    {
+      "id": "punkt309",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(309))"
+    },
+    {
+      "id": "punkt310",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(310))"
+    },
+    {
+      "id": "punkt310",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(310))"
+    },
+    {
+      "id": "punkt310",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(310))"
+    },
+    {
+      "id": "punkt311",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(311))"
+    },
+    {
+      "id": "punkt311",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(311))"
+    },
+    {
+      "id": "punkt311",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(311))"
+    },
+    {
+      "id": "punkt312",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(312))"
+    },
+    {
+      "id": "punkt312",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(312))"
+    },
+    {
+      "id": "punkt312",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(312))"
+    },
+    {
+      "id": "punkt313",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(313))"
+    },
+    {
+      "id": "punkt313",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(313))"
+    },
+    {
+      "id": "punkt313",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(313))"
+    },
+    {
+      "id": "punkt314",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(314))"
+    },
+    {
+      "id": "punkt314",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(314))"
+    },
+    {
+      "id": "punkt314",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(314))"
+    },
+    {
+      "id": "punkt315",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(315))"
+    },
+    {
+      "id": "punkt315",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(315))"
+    },
+    {
+      "id": "punkt315",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(315))"
+    },
+    {
+      "id": "punkt316",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(316))"
+    },
+    {
+      "id": "punkt316",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(316))"
+    },
+    {
+      "id": "punkt316",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(316))"
+    },
+    {
+      "id": "punkt317",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(317))"
+    },
+    {
+      "id": "punkt317",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(317))"
+    },
+    {
+      "id": "punkt317",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(317))"
+    },
+    {
+      "id": "punkt318",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(318))"
+    },
+    {
+      "id": "punkt318",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(318))"
+    },
+    {
+      "id": "punkt318",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(318))"
+    },
+    {
+      "id": "punkt319",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(319))"
+    },
+    {
+      "id": "punkt319",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(319))"
+    },
+    {
+      "id": "punkt319",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(319))"
+    },
+    {
+      "id": "punkt320",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(320))"
+    },
+    {
+      "id": "punkt320",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(320))"
+    },
+    {
+      "id": "punkt320",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(320))"
+    },
+    {
+      "id": "punkt321",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(321))"
+    },
+    {
+      "id": "punkt321",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(321))"
+    },
+    {
+      "id": "punkt321",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(321))"
+    },
+    {
+      "id": "punkt322",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(322))"
+    },
+    {
+      "id": "punkt322",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(322))"
+    },
+    {
+      "id": "punkt322",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(322))"
+    },
+    {
+      "id": "punkt323",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(323))"
+    },
+    {
+      "id": "punkt323",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(323))"
+    },
+    {
+      "id": "punkt323",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(323))"
+    },
+    {
+      "id": "punkt324",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(324))"
+    },
+    {
+      "id": "punkt324",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(324))"
+    },
+    {
+      "id": "punkt324",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(324))"
+    },
+    {
+      "id": "punkt325",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(325))"
+    },
+    {
+      "id": "punkt325",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(325))"
+    },
+    {
+      "id": "punkt325",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(325))"
+    },
+    {
+      "id": "punkt326",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(326))"
+    },
+    {
+      "id": "punkt326",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(326))"
+    },
+    {
+      "id": "punkt326",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(326))"
+    },
+    {
+      "id": "punkt327",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(327))"
+    },
+    {
+      "id": "punkt327",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(327))"
+    },
+    {
+      "id": "punkt327",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(327))"
+    },
+    {
+      "id": "punkt328",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(328))"
+    },
+    {
+      "id": "punkt328",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(328))"
+    },
+    {
+      "id": "punkt328",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(328))"
+    },
+    {
+      "id": "punkt329",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(329))"
+    },
+    {
+      "id": "punkt329",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(329))"
+    },
+    {
+      "id": "punkt329",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(329))"
+    },
+    {
+      "id": "punkt330",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(330))"
+    },
+    {
+      "id": "punkt330",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(330))"
+    },
+    {
+      "id": "punkt330",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(330))"
+    },
+    {
+      "id": "punkt331",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(331))"
+    },
+    {
+      "id": "punkt331",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(331))"
+    },
+    {
+      "id": "punkt331",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(331))"
+    },
+    {
+      "id": "punkt332",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(332))"
+    },
+    {
+      "id": "punkt332",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(332))"
+    },
+    {
+      "id": "punkt332",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(332))"
+    },
+    {
+      "id": "punkt333",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(333))"
+    },
+    {
+      "id": "punkt333",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(333))"
+    },
+    {
+      "id": "punkt333",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(333))"
+    },
+    {
+      "id": "punkt334",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(334))"
+    },
+    {
+      "id": "punkt334",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(334))"
+    },
+    {
+      "id": "punkt334",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(334))"
+    },
+    {
+      "id": "punkt335",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(335))"
+    },
+    {
+      "id": "punkt335",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(335))"
+    },
+    {
+      "id": "punkt335",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(335))"
+    },
+    {
+      "id": "punkt336",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(336))"
+    },
+    {
+      "id": "punkt336",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(336))"
+    },
+    {
+      "id": "punkt336",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(336))"
+    },
+    {
+      "id": "punkt337",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(337))"
+    },
+    {
+      "id": "punkt337",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(337))"
+    },
+    {
+      "id": "punkt337",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(337))"
+    },
+    {
+      "id": "punkt338",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(338))"
+    },
+    {
+      "id": "punkt338",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(338))"
+    },
+    {
+      "id": "punkt338",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(338))"
+    },
+    {
+      "id": "punkt339",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(339))"
+    },
+    {
+      "id": "punkt339",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(339))"
+    },
+    {
+      "id": "punkt339",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(339))"
+    },
+    {
+      "id": "punkt340",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(340))"
+    },
+    {
+      "id": "punkt340",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(340))"
+    },
+    {
+      "id": "punkt340",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(340))"
+    },
+    {
+      "id": "punkt341",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(341))"
+    },
+    {
+      "id": "punkt341",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(341))"
+    },
+    {
+      "id": "punkt341",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(341))"
+    },
+    {
+      "id": "punkt342",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(342))"
+    },
+    {
+      "id": "punkt342",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(342))"
+    },
+    {
+      "id": "punkt342",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(342))"
+    },
+    {
+      "id": "punkt343",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(343))"
+    },
+    {
+      "id": "punkt343",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(343))"
+    },
+    {
+      "id": "punkt343",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(343))"
+    },
+    {
+      "id": "punkt344",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(344))"
+    },
+    {
+      "id": "punkt344",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(344))"
+    },
+    {
+      "id": "punkt344",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(344))"
+    },
+    {
+      "id": "punkt345",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(345))"
+    },
+    {
+      "id": "punkt345",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(345))"
+    },
+    {
+      "id": "punkt345",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(345))"
+    },
+    {
+      "id": "punkt346",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(346))"
+    },
+    {
+      "id": "punkt346",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(346))"
+    },
+    {
+      "id": "punkt346",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(346))"
+    },
+    {
+      "id": "punkt347",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(347))"
+    },
+    {
+      "id": "punkt347",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(347))"
+    },
+    {
+      "id": "punkt347",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(347))"
+    },
+    {
+      "id": "punkt348",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(348))"
+    },
+    {
+      "id": "punkt348",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(348))"
+    },
+    {
+      "id": "punkt348",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(348))"
+    },
+    {
+      "id": "punkt349",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(349))"
+    },
+    {
+      "id": "punkt349",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(349))"
+    },
+    {
+      "id": "punkt349",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(349))"
+    },
+    {
+      "id": "punkt350",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(350))"
+    },
+    {
+      "id": "punkt350",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(350))"
+    },
+    {
+      "id": "punkt350",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(350))"
+    },
+    {
+      "id": "punkt351",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(351))"
+    },
+    {
+      "id": "punkt351",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(351))"
+    },
+    {
+      "id": "punkt351",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(351))"
+    },
+    {
+      "id": "punkt352",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(352))"
+    },
+    {
+      "id": "punkt352",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(352))"
+    },
+    {
+      "id": "punkt352",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(352))"
+    },
+    {
+      "id": "punkt353",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(353))"
+    },
+    {
+      "id": "punkt353",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(353))"
+    },
+    {
+      "id": "punkt353",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(353))"
+    },
+    {
+      "id": "punkt354",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(354))"
+    },
+    {
+      "id": "punkt354",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(354))"
+    },
+    {
+      "id": "punkt354",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(354))"
+    },
+    {
+      "id": "punkt355",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(355))"
+    },
+    {
+      "id": "punkt355",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(355))"
+    },
+    {
+      "id": "punkt355",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(355))"
+    },
+    {
+      "id": "punkt356",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(356))"
+    },
+    {
+      "id": "punkt356",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(356))"
+    },
+    {
+      "id": "punkt356",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(356))"
+    },
+    {
+      "id": "punkt357",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(357))"
+    },
+    {
+      "id": "punkt357",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(357))"
+    },
+    {
+      "id": "punkt357",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(357))"
+    },
+    {
+      "id": "punkt358",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(358))"
+    },
+    {
+      "id": "punkt358",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(358))"
+    },
+    {
+      "id": "punkt358",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(358))"
+    },
+    {
+      "id": "punkt359",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(359))"
+    },
+    {
+      "id": "punkt359",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(359))"
+    },
+    {
+      "id": "punkt359",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(359))"
+    },
+    {
+      "id": "punkt360",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(360))"
+    },
+    {
+      "id": "punkt360",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(360))"
+    },
+    {
+      "id": "punkt360",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(360))"
+    },
+    {
+      "id": "punkt361",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(361))"
+    },
+    {
+      "id": "punkt361",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(361))"
+    },
+    {
+      "id": "punkt361",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(361))"
+    },
+    {
+      "id": "punkt362",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(362))"
+    },
+    {
+      "id": "punkt362",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(362))"
+    },
+    {
+      "id": "punkt362",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(362))"
+    },
+    {
+      "id": "punkt363",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(363))"
+    },
+    {
+      "id": "punkt363",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(363))"
+    },
+    {
+      "id": "punkt363",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(363))"
+    },
+    {
+      "id": "punkt364",
+      "attr": "cx",
+      "value": "prj1(POINT_MAP(364))"
+    },
+    {
+      "id": "punkt364",
+      "attr": "cy",
+      "value": "prj2(POINT_MAP(364))"
+    },
+    {
+      "id": "punkt364",
+      "attr": "fill",
+      "value": "CLUSTER_COLOR_MAP(CLUSTER_ALLOCATION(364))"
+    }
+  ]
+}

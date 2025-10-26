@@ -1,0 +1,319 @@
+DEFINITIONS
+  VECTOR_SPACE == REAL * REAL;
+    MAX2(x,y) == (IF x >= y THEN x ELSE y END);
+
+    MATRIX == ((1..2) × (1..2)) → REAL;
+    CLUSTER_TYPE == VECTOR_SPACE × (MATRIX × REAL);
+    RESP_TYPE == dom(POINTS)× dom(CLUSTERS);
+    DET ==
+    %sigma.(sigma : MATRIX | 
+        sigma((1,1)) * sigma((2,2)) 
+      - sigma((1,2)) * sigma((2,1))
+    );
+    /*ARCTAN_SUM ==
+    %x.(x : REAL |
+        x - (RPOW(x,3.0) / 3.0)
+          + (RPOW(x,5.0) / 5.0)
+          - (RPOW(x,7.0) / 7.0)
+          + (RPOW(x,9.0) / 9.0)
+          - (RPOW(x,11.0) / 11.0)
+          + (RPOW(x,13.0) / 13.0)
+    );
+    ARCTAN_APPROX ==
+    %x.(x : REAL |
+        IF RSQRT(x * x) <= 1.0 THEN
+            ARCTAN_SUM(x)
+        ELSE
+            IF RSQRT(x * x) <= 10.0 THEN
+                IF x > 0.0 THEN
+                    Pi / 2.0 - ARCTAN_SUM(1.0 / x)
+                ELSE
+                    -Pi / 2.0 - ARCTAN_SUM(1.0 / x)
+                END
+            ELSE
+                IF x > 0.0 THEN
+                    Pi / 2.0
+                ELSE
+                    -Pi / 2.0
+                END
+            END
+        END
+    ); */
+
+    ARCTAN2_APPROX ==
+    %y, x.(y : REAL & x : REAL |
+        IF x > 0.0 THEN
+            RATAN(y/x)
+        ELSE IF x < 0.0 & y >= 0.0 THEN
+                RATAN(y/x) + Pi
+        ELSE IF x < 0.0 & y < 0.0 THEN
+                RATAN(y/x) - Pi
+        ELSE IF x = 0.0 & y > 0.0 THEN
+                Pi / 2.0
+        ELSE IF x = 0.0 & y < 0.0 THEN
+                -Pi / 2.0
+        ELSE
+                0.0 /* x = 0.0 & y = 0.0, optional Fall */
+        END
+        END
+        END
+        END
+        END
+    ); 
+
+    TRACE == %sigma.(sigma : MATRIX | 
+                     sigma((1,1)) + sigma((2,2)));
+
+    EIGENVALUE_LARGE ==
+    %sigma.(sigma : MATRIX |
+        IF RPOW(TRACE(sigma), 2.0) 
+               - 4.0 * DET(sigma) >= 0.0 THEN
+            (TRACE(sigma) + 
+             RSQRT(RPOW(TRACE(sigma), 2.0) - 
+             4.0 * DET(sigma))) / 2.0
+        ELSE 
+/* wird nier auftretten weil positiv 
+   semidefinit aber sonst gibt der wahrnung aus  */
+            TRACE(sigma) / 2.0 
+        END
+    );
+
+    
+    EIGENVALUE_SMALL == 
+    %sigma.(sigma : MATRIX |
+        (TRACE(sigma) - 
+                   RSQRT(RPOW(TRACE(sigma), 2.0) - 
+                       4.0 * DET(sigma))) / 2.0
+    );
+
+
+    EIGENVECTOR_ANGLE == 
+    %sigma.(sigma : MATRIX |
+        IF sigma((1,2)) /= 0.0 THEN
+            ARCTAN2_APPROX(- (sigma((1,1)) - 
+            EIGENVALUE_LARGE(sigma)), sigma((1,2)))
+        ELSE
+            0.0  /* falls b = 0 -> 
+                Vektor liegt auf der x-Achse */
+        END
+    );
+
+
+
+
+    RGB == NATURAL × (NATURAL × NATURAL);
+
+    MAHALANOBIS ==
+    %x, mu, sigma.(
+        x : VECTOR_SPACE & mu : 
+            VECTOR_SPACE & sigma : 
+            MATRIX |
+        (prj1(x) - prj1(mu)) * 
+        ( (prj1(x) - prj1(mu)) * 
+            MATRIX_INVERSE(sigma)((1,1)) + 
+          (prj2(x) - prj2(mu)) * 
+            MATRIX_INVERSE(sigma)((2,1)) )
+        +
+        (prj2(x) - prj2(mu)) * 
+        ( (prj1(x) - prj1(mu)) * 
+            MATRIX_INVERSE(sigma)((1,2)) + 
+          (prj2(x) - prj2(mu)) * 
+            MATRIX_INVERSE(sigma)((2,2)) )
+    );
+
+    MATRIX_INVERSE ==
+    %M.(
+        M : ((1..2)×(1..2))→REAL |
+        { (1,1) |-> M((2,2)) / 
+       (M((1,1))*M((2,2)) - M((1,2))*M((2,1))),
+          (1,2) |-> -M((1,2)) / 
+       (M((1,1))*M((2,2)) - M((1,2))*M((2,1))),
+          (2,1) |-> -M((2,1)) / 
+       (M((1,1))*M((2,2)) - M((1,2))*M((2,1))),
+          (2,2) |-> M((1,1)) / 
+       (M((1,1))*M((2,2)) - M((1,2))*M((2,1)))
+        }
+    );
+
+GAUSS_DENSITY ==
+    %x, mu, sigma.(
+        x : VECTOR_SPACE & 
+        mu : VECTOR_SPACE & 
+        sigma : MATRIX |
+        (1.0 / (2.0 * Pi * RSQRT(DET(sigma)))) *
+        REXP(-0.5 * TEMP * MAHALANOBIS(x, mu, sigma))
+    );
+
+
+    ABS == %x.(x: REAL | IF x < 0.0 THEN -x ELSE x END);
+
+    VECTOR_DIFF == %x,y.(x : VECTOR_SPACE & y : VECTOR_SPACE |
+        (ABS(prj1(x) - prj1(y)) |-> ABS(prj2(x) - prj2(y)))
+    );
+
+    VECTOR_ABS == %x.(x : VECTOR_SPACE |
+        RSQRT(prj1(x)*prj1(x) + prj2(x)*prj2(x))
+    );
+
+    VECTOR_DISTANCE == %x,y.(x: VECTOR_SPACE & y: VECTOR_SPACE |
+        VECTOR_ABS(VECTOR_DIFF(x,y))
+    );
+
+    C_IDX == dom(CLUSTERS); 
+    N_POINTS == real(card(dom(POINTS)));
+    K_CLUST == real(CLUSTER_COUNT);
+
+    MEAN_OF_POINTS == (
+        SIGMA(i).(i:dom(POINTS) | prj1(POINTS(i))) / N_POINTS,
+        SIGMA(i).(i:dom(POINTS) | prj2(POINTS(i))) / N_POINTS
+    );
+
+    
+    CENTROID_MAP == %c.(c : C_IDX | prj1(CLUSTERS(c)));
+
+
+    WEIGHT_MAP == %c.(c : C_IDX | c |-> prj2(prj2(CLUSTERS(c))));
+    WEIGHT == %c.(c : C_IDX | prj2(WEIGHT_MAP(c)));
+    COV_MAP == %c.(c: C_IDX | prj1(prj2(CLUSTERS(c))));
+
+
+    NK(c) == SIGMA(i).( i : dom(POINTS) | RESP((i,c)) );
+
+    RSET(i) ==
+  { (c).( c : C_IDX & i|->c : dom(RESP) ) | RESP(i|->c) }; 
+
+MAX_R(i) ==
+  (IF card(RSET(i)) = 0
+   THEN 0.0
+   ELSE RMAXIMUM(RSET(i))
+   END);
+
+
+ARGMAX_SET(i) ==
+  { (c).( c : C_IDX
+          & i|->c : dom(RESP)
+          & RESP(i|->c) = MAX_R(i) )  |  c };
+
+
+
+HARD_ALLOCATION(i) ==
+  (IF ARGMAX_SET(i) = {}
+   THEN 1
+   ELSE min(ARGMAX_SET(i))
+   END);
+
+
+
+
+
+D(i,j) == (IF i = j THEN 0.0
+           ELSE (IF i < j THEN DIST((i,j))
+           ELSE DIST((j,i)) END)
+           END);
+
+
+
+    
+
+
+
+    HARD_SIZE(c) ==
+  real(card({ i | i : dom(POINTS) & HARD_ALLOCATION(i) = c }));
+
+W_HARD ==
+  SIGMA(i).(
+    i : dom(POINTS) |
+      (VECTOR_DISTANCE(POINTS(i), CENTROID_MAP(HARD_ALLOCATION(i))) ** 2)
+  );
+
+B_HARD ==
+  SIGMA(c).(
+    c : C_IDX |
+      HARD_SIZE(c) * (VECTOR_DISTANCE(CENTROID_MAP(c), MEAN_OF_POINTS) ** 2)
+  );
+
+CH_INDEX ==
+  (IF CLUSTER_COUNT > 1 & card(dom(POINTS)) > CLUSTER_COUNT
+   THEN ( (B_HARD / (K_CLUST - 1.0)) / (W_HARD / (N_POINTS - K_CLUST)) )
+   ELSE 0.0
+   END);
+
+
+
+
+    avg_dist_to_cluster(ii, cc) ==
+      ( SIGMA(jj).(
+          jj : dom(POINTS) & HARD_ALLOCATION(jj) = cc
+          | D(ii,jj)
+        )
+      ) / real(card({ jj |
+        jj : dom(POINTS) & HARD_ALLOCATION(jj) = cc }));
+
+    intra_avg_dist(ii) ==
+      (IF card({ jj |
+            jj : dom(POINTS) &
+            jj /= ii &
+            HARD_ALLOCATION(jj) = HARD_ALLOCATION(ii) }) = 0
+       THEN 0.0
+       ELSE
+        ( SIGMA(jj).(
+            jj : dom(POINTS) &
+            jj /= ii &
+            HARD_ALLOCATION(jj) = HARD_ALLOCATION(ii)
+            | D(ii,jj)
+          ) ) /
+        real(card({ jj |
+          jj : dom(POINTS) &
+          jj /= ii &
+          HARD_ALLOCATION(jj) = HARD_ALLOCATION(ii) }))
+       END);
+
+    dist_inter_cluster(ii) ==
+      (IF card({ cc |
+            cc : C_IDX &
+            cc /= HARD_ALLOCATION(ii) &
+            card({ jj | jj:dom(POINTS) &
+                        HARD_ALLOCATION(jj) = cc }) > 0 }) = 0
+       THEN 0.0
+       ELSE min({
+          (cc).( cc : C_IDX &
+                 cc /= HARD_ALLOCATION(ii) &
+                 card({ jj | jj:dom(POINTS) &
+                             HARD_ALLOCATION(jj) = cc }) > 0 )
+          | avg_dist_to_cluster(ii, cc)
+       })
+       END);
+
+    sil_point(ii) ==
+      (IF MAX2(intra_avg_dist(ii), dist_inter_cluster(ii)) = 0.0
+       THEN 0.0
+       ELSE (dist_inter_cluster(ii) - intra_avg_dist(ii))
+            / MAX2(intra_avg_dist(ii), dist_inter_cluster(ii))
+       END);
+
+    SILHOUETTE ==
+      (IF card(dom(POINTS)) = 0
+       THEN 0.0
+       ELSE (SIGMA(ii).( ii : dom(POINTS) | sil_point(ii) ))
+            / real(card(dom(POINTS)))
+       END);
+
+   
+
+    MIX_SUM(ii) ==
+      SIGMA(cc).( cc : C_IDX |
+        WEIGHT(cc) * GAUSS_DENSITY(POINTS(ii), CENTROID_MAP(cc), COV_MAP(cc))
+      );
+
+    LOG_LIKELIHOOD ==
+  SIGMA(ii).(
+    ii : dom(POINTS) |
+      RLOGe( RMAX( MIX_SUM(ii), REPSILON ) )
+  );
+
+
+    K_PARAMS ==
+      5.0 * K_CLUST + real(CLUSTER_COUNT - 1);
+
+    AIC_VAL == 2.0 * K_PARAMS - 2.0 * LOG_LIKELIHOOD;
+    BIC_VAL == K_PARAMS * RLOGe( RMAX( real(card(dom(POINTS))), 1.0 ) ) - 2.0 * LOG_LIKELIHOOD;
